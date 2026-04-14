@@ -1,0 +1,24 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: '#0D0D12',
+        accent: '#C9A84C',
+        background: '#FAF8F5',
+        slate: '#2A2A35',
+        ivory: '#FAF8F5'
+      },
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+        drama: ['"Playfair Display"', 'serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+    },
+  },
+  plugins: [],
+}

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vitality | Scanner</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#525c6c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed-variant": "#006a2d",
+                    "surface-bright": "#f5f6f8",
+                    "on-error-container": "#520c00",
+                    "on-primary": "#ceffd0",
+                    "on-tertiary-container": "#004b56",
+                    "inverse-surface": "#0c0f10",
+                    "surface-variant": "#dadde0",
+                    "surface-tint": "#006a2d",
+                    "tertiary-dim": "#005865",
+                    "inverse-on-surface": "#9b9d9f",
+                    "tertiary": "#006573",
+                    "on-secondary-fixed": "#36404f",
+                    "surface-container-highest": "#dadde0",
+                    "primary-dim": "#005d26",
+                    "tertiary-fixed": "#00e0fd",
+                    "on-primary-container": "#005f28",
+                    "error-dim": "#b92902",
+                    "outline-variant": "#abadaf",
+                    "on-tertiary-fixed": "#00363e",
+                    "secondary-dim": "#465060",
+                    "secondary-fixed": "#d9e3f6",
+                    "inverse-primary": "#6bff8f",
+                    "error-container": "#f95630",
+                    "on-surface": "#2c2f31",
+                    "primary-fixed": "#6bff8f",
+                    "surface-container-high": "#e0e3e5",
+                    "primary-container": "#6bff8f",
+                    "on-surface-variant": "#595c5e",
+                    "secondary-container": "#d9e3f6",
+                    "on-secondary-container": "#485262",
+                    "on-error": "#ffefec",
+                    "on-tertiary-fixed-variant": "#005561",
+                    "primary-fixed-dim": "#5bf083",
+                    "surface-dim": "#d1d5d8",
+                    "outline": "#757779",
+                    "on-primary-fixed": "#004a1d",
+                    "on-tertiary": "#daf8ff",
+                    "on-background": "#2c2f31",
+                    "surface-container": "#e6e8eb",
+                    "on-secondary": "#eef3ff",
+                    "primary": "#006a2d",
+                    "on-secondary-fixed-variant": "#525c6c",
+                    "error": "#b02500",
+                    "surface": "#f5f6f8",
+                    "background": "#f5f6f8",
+                    "surface-container-low": "#eff1f3",
+                    "tertiary-fixed-dim": "#00d1ec",
+                    "secondary-fixed-dim": "#cbd5e8",
+                    "tertiary-container": "#00e0fd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scanner-frame {
+            box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close up portrait of a healthy smiling woman with natural lighting and soft blurred outdoor background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB59s8W-iI6TPKZBNjkXpWYp33HCl83GRHrBlQkgAJ0B6kB1ZgZRckEj0JdoT2rrRYVjHVy2B8KpyXdYt2-lNgK938x24cYtw3STAFCJnpeYcf5hHYn5DboLCejv90G0kvlhxdAMNj9rZjQ-Mvs7J5RCXO6CMjMQkLJI1bWX4qPTx9fH39FL7q5Zo-cOBhnSdS32X4gZNVivfbVj0vdcIx8qmMwzDcnuIfIGaMJvHxZCiMkzueyK_81Kmx2PoEEMehxe-uJnNlmJHja"/>
+</div>
+<span class="font-['Manrope'] font-black text-2xl text-green-800 dark:text-green-400 italic">Vitality</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-full transition-colors active:scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-20 pb-32 min-h-screen">
+<!-- Viewfinder Section -->
+<div class="px-6 mb-8">
+<div class="relative w-full aspect-[3/4] rounded-[2.5rem] overflow-hidden bg-black shadow-2xl">
+<!-- Camera Feed Simulation -->
+<img alt="Camera Feed" class="w-full h-full object-cover opacity-80" data-alt="Top down view of various fresh organic vegetables and healthy grocery items on a light textured surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuAM2WgiOKKDCrz7XR1jmUsOcN9DW7GiNashMdgFfTC_fzzxwibYQudJI0TlXR5Jd-4ZVKvDu56yNp8JuNEFidLO-3Yg0Ji8uKQN_flnDER-yYPfasgDVV07DnNTrIqPGP4B6_eO8_nmpG3BEuWMvz7mxVXRd8jQul3oQQ1xpMG_704jvbNHjO3AaDtgbpLduFx7cCeNQuxc9dlGJ_HP-kqW6M8pG0kTaRA_R4LTXgVUSKoPvSgNPhHCmyw-AfeNMVDJGsisSeWtSy"/>
+<!-- Scanner Overlay -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="relative w-64 h-64">
+<!-- Corner Accents -->
+<div class="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 border-primary-fixed rounded-tl-lg"></div>
+<div class="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 border-primary-fixed rounded-tr-lg"></div>
+<div class="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 border-primary-fixed rounded-bl-lg"></div>
+<div class="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 border-primary-fixed rounded-br-lg"></div>
+<!-- Scanning Line Animation -->
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary-fixed to-transparent shadow-[0_0_15px_rgba(107,255,143,0.8)] translate-y-32"></div>
+<!-- Dimmed Surrounding -->
+<div class="scanner-frame absolute inset-[-1000px]"></div>
+</div>
+</div>
+<!-- Scanner Controls Overlay -->
+<div class="absolute bottom-6 left-0 w-full px-6 flex justify-between items-center">
+<button class="w-12 h-12 flex items-center justify-center bg-black/40 backdrop-blur-md rounded-full text-white hover:bg-black/60 transition-all active:scale-90">
+<span class="material-symbols-outlined">flash_on</span>
+</button>
+<button class="px-6 py-3 bg-black/40 backdrop-blur-md rounded-full text-white text-sm font-bold flex items-center gap-2 hover:bg-black/60 transition-all active:scale-90">
+<span class="material-symbols-outlined text-sm">keyboard</span>
+                        Enter Manual Code
+                    </button>
+<button class="w-12 h-12 flex items-center justify-center bg-black/40 backdrop-blur-md rounded-full text-white hover:bg-black/60 transition-all active:scale-90">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+</div>
+</div>
+</div>
+<!-- History Section -->
+<section class="px-6">
+<div class="flex items-baseline justify-between mb-6">
+<h2 class="font-headline font-bold text-2xl text-on-surface tracking-tight">Recent Scans</h2>
+<button class="text-primary font-bold text-sm tracking-wide">VIEW ALL</button>
+</div>
+<!-- Bento Grid History -->
+<div class="grid grid-cols-2 gap-4">
+<!-- History Item 1 -->
+<div class="bg-surface-container-low p-4 rounded-xl flex flex-col gap-3 group">
+<div class="w-full aspect-square rounded-lg overflow-hidden">
+<img alt="Organic Milk" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close up of a glass bottle of fresh organic milk on a clean white background with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcd_3NyCuTq6-xbDwUUulUwIlGJ4BKSZYJWIcT5YxkCjr1WEGairfpY51dLy6IS1PBVJ_7wV45wLbDsSAR-bsFwHvHj-CIY4HlaOGpmA2iUoF0o6wvDyeSgBCLWmY0DzMKsZpcLp0gpOpw1sWIeu4MiI2iK0otNGB1uxXxCLdS0T6C1a5EhB1jsAu4qkbQgRmVh9_JLMTLYU0VzPrwhDirg1zEYj_vN2dbLw074Z7gz_MJTa1DS10ihtRIdfAVj8E4RjGzvPiNXVn1"/>
+</div>
+<div>
+<p class="font-bold text-on-surface text-sm truncate">Organic Whole Milk</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-xs font-medium text-on-surface-variant">146 kcal</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant/30"></span>
+<span class="text-xs font-medium text-tertiary">2m ago</span>
+</div>
+</div>
+</div>
+<!-- History Item 2 -->
+<div class="bg-surface-container-low p-4 rounded-xl flex flex-col gap-3 group">
+<div class="w-full aspect-square rounded-lg overflow-hidden">
+<img alt="Greek Salad Bowl" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Vibrant healthy salad bowl with fresh greens, feta cheese, and olives under bright natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs298UrNkLBvY0aRxF0_KXSTOk0i7U0OQU5NQf1ht_Bb31nkxbVI5bHcUiVBx_1TO23aj4oZjs_S2yXLrgdJ_uE_FzDg9sEiJczKKPP3HTA9I2kO9PMw2DtBmSQzULuVV5uc4Hcd3ZVkvoH6qNQNuFz3PrP0naR4MmH0ISRLBx_Z-iq8WMzmTc4GQhXfDfS2S-FCsr7-hN4H0Y7MtXTBcKzL0HXdrQ3MJiM7rCWYMhzPoFXNCo5eRqA3jsbOIob0eIGMDRI5VjDHRp"/>
+</div>
+<div>
+<p class="font-bold text-on-surface text-sm truncate">Greek Salad Bowl</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-xs font-medium text-on-surface-variant">320 kcal</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant/30"></span>
+<span class="text-xs font-medium text-tertiary">1h ago</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Recognition Snackbar -->
+<div class="fixed bottom-32 left-0 w-full px-6 z-40 pointer-events-none">
+<div class="pointer-events-auto bg-surface-container-lowest border-l-4 border-primary p-5 rounded-xl shadow-[0px_20px_40px_rgba(44,47,49,0.1)] flex items-center gap-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img alt="Recognition Image" class="w-full h-full object-cover" data-alt="Delicious dark chocolate bar broken into pieces on a textured slate background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC76rjwzpCwzLggSPf75lvtD5TmnuPJd-hfkcguVsql1dUutqGZRYbIAhQ7dPG9tKsyphm7aWMWu4CYP3lHpCTLi4chihPZfqYru9mmHB9aAntg7BIvl74Sh2JVKB9KNo9JEKIb2o7hl1jpN86sQ5j-Qfiih-L0aY2C32UYpdWiQNGLUB5GSR7ZZN3NOn0tHfSce3A2tKIXE3iNKjivmknuwP2uh32qjrs2EiksLS98RL1lkH0vH5cEwJoByB9BnnXShHhasJ4ut3_d"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold tracking-[0.1em] text-primary uppercase">RECOGNIZED</span>
+<div class="h-[1px] flex-1 bg-outline-variant/20"></div>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface leading-tight">Dark Chocolate 85%</h3>
+<p class="text-sm font-medium text-on-surface-variant">540 kcal <span class="text-outline-variant mx-1">•</span> Per 100g</p>
+</div>
+<button class="w-10 h-10 bg-primary-container text-on-primary-container rounded-full flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined font-bold">add</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-8 pb-8 pt-4 bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-2xl shadow-[0px_-10px_40px_rgba(44,47,49,0.04)] rounded-t-[2rem] z-50">
+<!-- Home -->
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-green-700 dark:hover:text-green-300 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</button>
+<!-- Search -->
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-green-700 dark:hover:text-green-300 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<!-- Scanner (Active) -->
+<button class="flex flex-col items-center justify-center bg-gradient-to-tr from-green-800 to-green-400 text-white rounded-2xl p-3 shadow-lg shadow-green-900/20 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="qr_code_scanner" style="font-variation-settings: 'FILL' 1;">qr_code_scanner</span>
+</button>
+<!-- Profile -->
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-green-700 dark:hover:text-green-300 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</nav>
+</body></html>

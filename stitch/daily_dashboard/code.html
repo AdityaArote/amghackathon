@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#525c6c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed-variant": "#006a2d",
+                    "surface-bright": "#f5f6f8",
+                    "on-error-container": "#520c00",
+                    "on-primary": "#ceffd0",
+                    "on-tertiary-container": "#004b56",
+                    "inverse-surface": "#0c0f10",
+                    "surface-variant": "#dadde0",
+                    "surface-tint": "#006a2d",
+                    "tertiary-dim": "#005865",
+                    "inverse-on-surface": "#9b9d9f",
+                    "tertiary": "#006573",
+                    "on-secondary-fixed": "#36404f",
+                    "surface-container-highest": "#dadde0",
+                    "primary-dim": "#005d26",
+                    "tertiary-fixed": "#00e0fd",
+                    "on-primary-container": "#005f28",
+                    "error-dim": "#b92902",
+                    "outline-variant": "#abadaf",
+                    "on-tertiary-fixed": "#00363e",
+                    "secondary-dim": "#465060",
+                    "secondary-fixed": "#d9e3f6",
+                    "inverse-primary": "#6bff8f",
+                    "error-container": "#f95630",
+                    "on-surface": "#2c2f31",
+                    "primary-fixed": "#6bff8f",
+                    "surface-container-high": "#e0e3e5",
+                    "primary-container": "#6bff8f",
+                    "on-surface-variant": "#595c5e",
+                    "secondary-container": "#d9e3f6",
+                    "on-secondary-container": "#485262",
+                    "on-error": "#ffefec",
+                    "on-tertiary-fixed-variant": "#005561",
+                    "primary-fixed-dim": "#5bf083",
+                    "surface-dim": "#d1d5d8",
+                    "outline": "#757779",
+                    "on-primary-fixed": "#004a1d",
+                    "on-tertiary": "#daf8ff",
+                    "on-background": "#2c2f31",
+                    "surface-container": "#e6e8eb",
+                    "on-secondary": "#eef3ff",
+                    "primary": "#006a2d",
+                    "on-secondary-fixed-variant": "#525c6c",
+                    "error": "#b02500",
+                    "surface": "#f5f6f8",
+                    "background": "#f5f6f8",
+                    "surface-container-low": "#eff1f3",
+                    "tertiary-fixed-dim": "#00d1ec",
+                    "secondary-fixed-dim": "#cbd5e8",
+                    "tertiary-container": "#00e0fd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .progress-ring-circle {
+            transition: stroke-dashoffset 0.35s;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface">
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a fitness coach with a friendly smile, natural lighting, soft background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxh2O5ZXcD2NIYUZhfMPuDSg4tvL0pCbbZ22ECL3Zr1QR8riZUz7PiNKrzNaDqTyFy3jRCqGSL53TXrSDHWBSHzNc6Y8wndIBKtoVGpnk-pfWKThfBh7Ib95IcgkN3jDrqFFD3wpl3R4HnTIvDCJUX_JGBtK8NZJkTT3b1vH8Yz6y830uE4v6MNEb7TlKQCJvGs73A4ON7T7_JD95s0xVITvE5qpIMv_VClwIcyM_VtJ6j31_DsEMIISImPt3dwv1R0atErt7MKabt"/>
+</div>
+<span class="font-['Manrope'] font-black text-2xl text-green-800 dark:text-green-400 italic">Vitality</span>
+</div>
+<button class="p-2 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-full transition-colors active:scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined text-green-800 dark:text-green-400">notifications</span>
+</button>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto space-y-8">
+<section class="relative bg-surface-container-lowest rounded-xl p-8 overflow-hidden">
+<div class="flex justify-between items-start relative z-10">
+<div class="space-y-1">
+<h2 class="font-headline font-extrabold text-on-surface-variant text-sm uppercase tracking-widest">Daily Intake</h2>
+<div class="flex items-baseline gap-1">
+<span class="font-headline font-bold text-5xl text-on-surface tracking-tight">1,840</span>
+<span class="font-headline font-medium text-on-surface-variant text-xl">/ 2,400 kcal</span>
+</div>
+<p class="text-primary font-semibold pt-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">bolt</span>
+                        560 kcal remaining
+                    </p>
+</div>
+<div class="absolute -right-8 top-1/2 -translate-y-1/2 opacity-90">
+<svg class="drop-shadow-[0_0_15px_rgba(0,106,45,0.15)]" height="200" viewbox="0 0 200 200" width="200">
+<circle class="text-surface-container-highest" cx="100" cy="100" fill="transparent" r="85" stroke="currentColor" stroke-width="14"></circle>
+<circle class="progress-ring-circle" cx="100" cy="100" fill="transparent" r="85" stroke="url(#gradient-primary)" stroke-dasharray="534" stroke-dashoffset="128" stroke-linecap="round" stroke-width="14"></circle>
+<defs>
+<lineargradient id="gradient-primary" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#006a2d"></stop>
+<stop offset="100%" stop-color="#6bff8f"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-3 gap-4">
+<div class="bg-surface-container-low p-5 rounded-xl flex flex-col items-center gap-3">
+<div class="relative w-16 h-16">
+<svg class="w-full h-full" viewbox="0 0 36 36">
+<circle class="text-surface-container-highest" cx="18" cy="18" fill="none" r="16" stroke="currentColor" stroke-width="3"></circle>
+<circle class="progress-ring-circle" cx="18" cy="18" fill="none" r="16" stroke="#006a2d" stroke-dasharray="100" stroke-dashoffset="25" stroke-linecap="round" stroke-width="3"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="text-[10px] font-bold">75%</span>
+</div>
+</div>
+<div class="text-center">
+<span class="block font-headline font-bold text-on-surface">142g</span>
+<span class="block text-[10px] uppercase tracking-tighter text-on-surface-variant font-bold">Protein</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-5 rounded-xl flex flex-col items-center gap-3">
+<div class="relative w-16 h-16">
+<svg class="w-full h-full" viewbox="0 0 36 36">
+<circle class="text-surface-container-highest" cx="18" cy="18" fill="none" r="16" stroke="currentColor" stroke-width="3"></circle>
+<circle class="progress-ring-circle" cx="18" cy="18" fill="none" r="16" stroke="#006573" stroke-dasharray="100" stroke-dashoffset="40" stroke-linecap="round" stroke-width="3"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="text-[10px] font-bold">60%</span>
+</div>
+</div>
+<div class="text-center">
+<span class="block font-headline font-bold text-on-surface">210g</span>
+<span class="block text-[10px] uppercase tracking-tighter text-on-surface-variant font-bold">Carbs</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-5 rounded-xl flex flex-col items-center gap-3">
+<div class="relative w-16 h-16">
+<svg class="w-full h-full" viewbox="0 0 36 36">
+<circle class="text-surface-container-highest" cx="18" cy="18" fill="none" r="16" stroke="currentColor" stroke-width="3"></circle>
+<circle class="progress-ring-circle" cx="18" cy="18" fill="none" r="16" stroke="#b02500" stroke-dasharray="100" stroke-dashoffset="65" stroke-linecap="round" stroke-width="3"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="text-[10px] font-bold">35%</span>
+</div>
+</div>
+<div class="text-center">
+<span class="block font-headline font-bold text-on-surface">52g</span>
+<span class="block text-[10px] uppercase tracking-tighter text-on-surface-variant font-bold">Fats</span>
+</div>
+</div>
+</section>
+<section class="space-y-6">
+<div class="flex justify-between items-end">
+<h3 class="font-headline font-bold text-2xl">Recent Meals</h3>
+<span class="text-sm font-medium text-primary">View History</span>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-4 transition-transform active:scale-[0.98]">
+<div class="w-16 h-16 rounded-xl bg-surface-container overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="vibrant healthy salad bowl with avocado, quinoa, and fresh greens on a light table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBsP5QfWyEtZ4mj6HSexS5N1R8VjhAGgnvS32EFSwbTTrisDWV2udG9GLzKeziZOPTfGfrhL7WHf08D-VWR74PtMT3BFQGzXPXhuKXRQFeMWsXsbNpudN7tWRaUX4CUQReHYLPW8dMC_vnG7I786QUb7jHmJzrMtKBvk95WJeuMW203gUuhRWX4gDtd3hh0ay36JZO91ySgpa0QGb67iOvWCYsz05LnIYjUUAqX0Xn6JDss4ZTjV-wLHMKtDCZZWyhwNL3diX1H_HK"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface">Avocado Quinoa Bowl</h4>
+<span class="text-on-surface font-headline font-bold text-lg">420</span>
+</div>
+<div class="flex justify-between items-center mt-1">
+<span class="text-xs text-on-surface-variant font-medium">Lunch • 1:30 PM</span>
+<span class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest">kcal</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-4 transition-transform active:scale-[0.98]">
+<div class="w-16 h-16 rounded-xl bg-surface-container overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="close-up of protein oatmeal topped with blueberries and almonds in a white ceramic bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJdMYfXiKyj6U_-hrMmDZX_XZK0mFN-fQ-cBsmDouu9JTMk5WEg6kOWiyazsMDI8bOTMlg5kzp8YbkN5FCwXgF9FwSLB90T6wt7niWCmgElvBBMmv3ayVIDzoXMJpaeHmcN2b3Ttf8ElzKsmkYf99Fdk2GzUsCTUHxgjI-quiE3TwgMcsgcE2RNb6c3wtaFg2SkIOFKah1uvL8x8bExwnDsUn02ez9wfLAEPJMkl762PIV93tMdJBpC9SC2a6b17By6dnmZKtJRNVi"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface">Blueberry Protein Oats</h4>
+<span class="text-on-surface font-headline font-bold text-lg">350</span>
+</div>
+<div class="flex justify-between items-center mt-1">
+<span class="text-xs text-on-surface-variant font-medium">Breakfast • 8:15 AM</span>
+<span class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest">kcal</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-4 transition-transform active:scale-[0.98]">
+<div class="w-16 h-16 rounded-xl bg-surface-container overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="macro shot of two boiled eggs and a handful of almonds on a wooden surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpd1idEG3oG1Ns-cslOHjYtqqh4nHtDlo091E-6Lk4ai2fPYe-6imKbR3enPRu8jGRtl076jYvYcbk50pwk7eeMpFyPPa28sRjf3paHtt2u5jCNAncjQU9dWITvbTiTZVqcV5KNyZHDXhtJL1Pk_kQkbKxQ4IaIQPwKRDx2UmJnfMXRcbN3Pp6JaT3mjeyZtUOuNGyxiXogxkUS_HJ-DL7MZVI9OxeGh1K3XwhWfjNKNqhvYW7ayl8PXdRgge4OqAZUEswh70-vvLq"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface">Almonds &amp; Boiled Eggs</h4>
+<span class="text-on-surface font-headline font-bold text-lg">180</span>
+</div>
+<div class="flex justify-between items-center mt-1">
+<span class="text-xs text-on-surface-variant font-medium">Snack • 11:00 AM</span>
+<span class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest">kcal</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div class="fixed bottom-28 right-8 z-50">
+<button class="w-16 h-16 bg-gradient-to-tr from-green-800 to-green-400 text-white rounded-2xl flex items-center justify-center shadow-lg shadow-green-900/20 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-2xl flex justify-around items-center px-8 pb-8 pt-4 shadow-[0px_-10px_40px_rgba(44,47,49,0.04)] rounded-t-[2rem]">
+<button class="flex flex-col items-center justify-center bg-gradient-to-tr from-green-800 to-green-400 text-white rounded-2xl p-3 shadow-lg shadow-green-900/20 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-green-700 dark:hover:text-green-300 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-green-700 dark:hover:text-green-300 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 p-3 hover:text-green-700 dark:hover:text-green-300 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined">person</span>
+</button>
+</nav>
+</body></html>
